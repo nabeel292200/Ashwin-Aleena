@@ -1,0 +1,11 @@
+{
+  "name": "ashwin-aleena-groom-invite",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "serve -s . -l 7421"
+  },
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}
